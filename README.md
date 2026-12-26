@@ -1,23 +1,24 @@
-# Nova Companion
+# NEYRIXA
 
-**AI gaming assistant for Windows · Closed-source software**
+**AI gaming companion for Windows · Proprietary software**
 
-Nova helps you ask questions, analyze screenshots, receive useful game tips, and customize Smart Live.
+NEYRIXA helps you understand game screenshots, ask questions, receive useful live tips, and customize performance and AI settings.
 
 ## Download
 
-### [Download Nova Companion 0.6.0 (Beta)](https://github.com/ayadismail31/Nova-Releases/releases/download/v0.6.0/Nova-Setup.exe)
+### [Download NEYRIXA 0.7.0 (Beta)](https://github.com/ayadismail31/NEYRIXA-Releases/releases/download/v0.7.0/NEYRIXA-Setup.exe)
 
-Choose Install, Update or Uninstall in the graphical setup. The online installer verifies the versioned download using SHA-256.
+1. Download the installer for Windows x64.
+2. Open Setup and choose **Install** or **Update**.
+3. Launch NEYRIXA from the Start menu and enter your supported AI API key in Settings.
 
-- [Offline installer](https://github.com/ayadismail31/Nova-Releases/releases/download/v0.6.0/Nova-Offline.exe)
-- [Release notes and all downloads](https://github.com/ayadismail31/Nova-Releases/releases/tag/v0.6.0)
+The same setup supports uninstalling. Existing Nova Companion local settings are retained where detected. Online Setup downloads and verifies the exact release package.
 
-**Windows x64.** Internet is needed for dependencies and connected AI features. Use your own API key. The installers are unsigned beta builds; SmartScreen may show a warning. Keep security protections enabled.
+- [Offline installer](https://github.com/ayadismail31/NEYRIXA-Releases/releases/download/v0.7.0/NEYRIXA-Offline.exe)
+- [Release notes and all downloads](https://github.com/ayadismail31/NEYRIXA-Releases/releases/tag/v0.7.0)
 
-### Dansk
-Nova er en AI-spilhjælper til Windows. Download installationsprogrammet og vælg Installér, Opdatér eller Afinstallér. Programmet er i beta.
+**Requirements:** Windows x64 and Internet for dependencies and connected AI features. The beta is unsigned and has not been fully tested on Windows. Windows may show SmartScreen warnings. Keep security protections enabled.
 
 ## Proprietary software
 
-This repository distributes the application only. The development source repository is private. No open-source license is granted. Distributed bytecode and runtime assets may be inspectable. Third-party dependencies retain their respective licenses.
+The source development repository is private. This public repository contains download information and distribution packages only. No open-source license is granted. Distributed bytecode and runtime assets may be inspectable; third-party dependencies retain their respective licenses.
