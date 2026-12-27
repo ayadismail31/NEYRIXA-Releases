@@ -12,7 +12,7 @@ NEYRIXA helps you understand game screenshots, ask questions, receive useful liv
 2. Open Setup and choose **Install** or **Update**.
 3. Launch NEYRIXA from the Start menu and enter your supported AI API key in Settings.
 
-The same setup supports uninstalling. Existing Nova Companion local settings are retained where detected. Online Setup downloads and verifies the exact release package.
+The same setup supports uninstalling. Local settings from earlier installations are retained where detected. Online Setup downloads and verifies the exact release package.
 
 - [Offline installer](https://github.com/ayadismail31/NEYRIXA-Releases/releases/download/v0.7.0/NEYRIXA-Offline.exe)
 - [Release notes and all downloads](https://github.com/ayadismail31/NEYRIXA-Releases/releases/tag/v0.7.0)
