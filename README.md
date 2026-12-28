@@ -4,13 +4,15 @@
 
 NEYRIXA brings customizable AI assistance for everyday questions, gaming, studying, work and coding into one desktop experience. It supports multiple compatible AI providers, local conversation threads, personalization, document excerpts, optional voice and visual game assistance.
 
+**AI can make mistakes. Check important information.** This notice is visible in both main chat and mini-chat.
+
 ## Public downloads
 
-**Current public version: 0.8.0 Beta 3** — pre-release.
+**Current public version: 0.8.0 Beta 4** — pre-release.
 
-- [Download NEYRIXA-Setup.exe (Beta 3)](https://github.com/ayadismail31/NEYRIXA-Releases/releases/download/v0.8.0-beta.3/NEYRIXA-Setup.exe)
-- [SHA-256 checksum](https://github.com/ayadismail31/NEYRIXA-Releases/releases/download/v0.8.0-beta.3/SHA256SUMS.txt)
-- [Release notes and all downloads](https://github.com/ayadismail31/NEYRIXA-Releases/releases/tag/v0.8.0-beta.3)
+- [Download NEYRIXA-Setup.exe (Beta 4)](https://github.com/ayadismail31/NEYRIXA-Releases/releases/download/v0.8.0-beta.4/NEYRIXA-Setup.exe)
+- [SHA-256 checksum](https://github.com/ayadismail31/NEYRIXA-Releases/releases/download/v0.8.0-beta.4/SHA256SUMS.txt)
+- [Release notes and all downloads](https://github.com/ayadismail31/NEYRIXA-Releases/releases/tag/v0.8.0-beta.4)
 
 1. Download the installer and verify its SHA-256 checksum.
 2. Close NEYRIXA, open Setup, review the license and choose Install or Update. Setup prepares Python 3.12 and necessary dependencies and builds the branded launcher locally.
@@ -30,7 +32,7 @@ The public channel checks on startup. You can also choose **Check for updates** 
 
 ## Requirements and beta status
 
-Windows 11 x64; Internet access for dependencies, updates and AI. Beta 1 to Beta 2 updates were confirmed on a real Windows PC. Beta 3 passed 93 offline tests and UI regression checks; two Windows-specific tests were skipped. Beta 3 still needs Windows installation/update testing. The installer remains unsigned and has not passed Microsoft Store certification. Keep Windows security protections enabled.
+Windows 11 x64; Internet access for dependencies, updates and AI. Beta 1 to Beta 2 updates were confirmed on a real Windows PC. Beta 4 passed 93 offline tests and UI regression checks; two Windows-specific tests were skipped. Beta 4 still needs Windows installation/update and visual testing. The installer remains unsigned and has not passed Microsoft Store certification. Keep Windows security protections enabled.
 
 ## Proprietary software
 
