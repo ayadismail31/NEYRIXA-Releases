@@ -8,14 +8,14 @@ NEYRIXA brings customizable AI assistance for everyday questions, gaming, studyi
 
 ## Public downloads
 
-**Current public version: 0.8.0 Beta 6** — pre-release.
+**Current public version: 0.8.0 Beta 7** — pre-release.
 
-- [Download NEYRIXA-Setup.exe (Beta 6)](https://github.com/ayadismail31/NEYRIXA-Releases/releases/download/v0.8.0-beta.6/NEYRIXA-Setup.exe)
-- [SHA-256 checksum](https://github.com/ayadismail31/NEYRIXA-Releases/releases/download/v0.8.0-beta.6/SHA256SUMS.txt)
-- [Release notes and all downloads](https://github.com/ayadismail31/NEYRIXA-Releases/releases/tag/v0.8.0-beta.6)
+- [Download NEYRIXA-Setup.exe (Beta 7)](https://github.com/ayadismail31/NEYRIXA-Releases/releases/download/v0.8.0-beta.7/NEYRIXA-Setup.exe)
+- [SHA-256 checksum](https://github.com/ayadismail31/NEYRIXA-Releases/releases/download/v0.8.0-beta.7/SHA256SUMS.txt)
+- [Release notes and all downloads](https://github.com/ayadismail31/NEYRIXA-Releases/releases/tag/v0.8.0-beta.7)
 
 1. Download the installer and verify its SHA-256 checksum.
-2. Close NEYRIXA, open Setup, review the license and choose Install or Update. Setup prepares Python 3.12 and necessary dependencies and builds the branded launcher locally.
+2. Close NEYRIXA, open Setup, review the license in the scrollable terms panel, select the always-visible acceptance checkbox and choose Accept and install or Accept and update. Setup prepares Python 3.12 and necessary dependencies and builds the branded launcher locally.
 3. Launch NEYRIXA and open **Settings → API Setup Guide**. Choose your provider, follow its official key-creation instructions, paste your own API key and exact supported chat model ID, review **Model capabilities**, and save settings. Optional saved keys are encrypted for your Windows account. Never share credentials.
 
 ## Features
@@ -34,7 +34,7 @@ The public channel checks on startup. You can also choose **Check for updates** 
 
 ## Requirements and beta status
 
-Windows 11 x64; Internet access for dependencies, updates and AI. Beta 1 to Beta 2 updates were confirmed on a real Windows PC. Beta 6 passed 104 offline tests and simulated UI regression checks; two Windows-specific tests were skipped. Beta 6 requires real Windows visual/installation/update testing and live API testing. The installer remains unsigned and has not passed Microsoft Store certification. Keep Windows security protections enabled.
+Windows 11 x64; Internet access for dependencies, updates and AI. Beta 1 to Beta 2 updates were confirmed on a real Windows PC. Beta 7 passed 106 offline tests and simulated UI regression checks; two Windows-specific tests were skipped. Beta 7 requires real Windows visual/installation/update testing of the revised license layout and live API testing. The installer remains unsigned and has not passed Microsoft Store certification. Keep Windows security protections enabled.
 
 ## Proprietary software
 
