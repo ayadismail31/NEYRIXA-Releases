@@ -1,32 +1,37 @@
 # NEYRIXA — AI Desktop Companion
 
-**Proprietary AI assistant for Windows 11 x64.**
+**Proprietary AI assistant for Windows 11 x64 only, for now.** No macOS, Linux, mobile or web app is currently available.
 
-NEYRIXA brings customizable AI assistance for everyday questions, gaming, studying, work and coding into one desktop experience. It supports compatible AI providers, local conversation threads, personalization, document excerpts, optional research, voice and game-aware assistance.
+NEYRIXA brings customizable AI assistance for everyday questions, gaming, studying, work and coding into one desktop experience. It supports multiple compatible AI providers, local conversation threads, personalization, document excerpts, optional voice and visual game assistance.
 
 ## Public downloads
 
-**Current public version: 0.8.0 Beta 2** — an experimental release for testing the updater.
+**Current public version: 0.8.0 Beta 3** — pre-release.
 
-- [Download NEYRIXA-Setup.exe (Beta 2)](https://github.com/ayadismail31/NEYRIXA-Releases/releases/download/v0.8.0-beta.2/NEYRIXA-Setup.exe)
-- [SHA-256 checksum](https://github.com/ayadismail31/NEYRIXA-Releases/releases/download/v0.8.0-beta.2/SHA256SUMS.txt)
-- [Release notes and all downloads](https://github.com/ayadismail31/NEYRIXA-Releases/releases/tag/v0.8.0-beta.2)
-- [Beta 1 — install this first if you want to test the upgrade](https://github.com/ayadismail31/NEYRIXA-Releases/releases/tag/v0.8.0-beta.1)
+- [Download NEYRIXA-Setup.exe (Beta 3)](https://github.com/ayadismail31/NEYRIXA-Releases/releases/download/v0.8.0-beta.3/NEYRIXA-Setup.exe)
+- [SHA-256 checksum](https://github.com/ayadismail31/NEYRIXA-Releases/releases/download/v0.8.0-beta.3/SHA256SUMS.txt)
+- [Release notes and all downloads](https://github.com/ayadismail31/NEYRIXA-Releases/releases/tag/v0.8.0-beta.3)
 
 1. Download the installer and verify its SHA-256 checksum.
-2. Close NEYRIXA, open Setup and choose Install or Update. Setup prepares Python 3.12 and necessary dependencies and builds the branded launcher locally.
-3. Launch NEYRIXA and connect your own supported AI provider and API key in Settings. Provider access, quotas and possible usage charges depend on your account.
+2. Close NEYRIXA, open Setup, review the license and choose Install or Update. Setup prepares Python 3.12 and necessary dependencies and builds the branded launcher locally.
+3. Launch NEYRIXA and open **Settings → API Setup Guide**. Choose your provider, follow its official key-creation instructions, paste your own API key and exact supported model ID, and save settings. Optional saved keys are encrypted for your Windows account. Never share credentials.
+
+## Features
+
+- **Assistant, Gaming, Student, Work and Coding:** tailored workspaces with separate chat contexts.
+- **Internet Research:** dedicated sidebar workspace for English or Danish Wikipedia excerpts, selectable sources and browser search. It is not unrestricted live web browsing. Enable it in Privacy Center first.
+- **API Setup Guide:** official instructions for Google Gemini, OpenAI, Anthropic / Claude, OpenRouter, Groq, Mistral, DeepSeek, xAI / Grok, Together AI and trusted OpenAI-compatible custom endpoints. The guide makes no AI calls. Provider access, quotas and possible usage charges depend on your account. No free unlimited API is guaranteed.
+- **Responsible AI:** instructions across generative provider requests to refuse real-world illegal or harmful assistance while allowing safe education and fictional gameplay. Model safeguards are not infallible. NEYRIXA does not execute generated actions or automate game input.
+- **Privacy:** local conversation management, optional memory and documents, separately controlled audio and image permissions, encrypted optional keys and no automatic paid provider fallback.
 
 ## Software updates
 
-The public channel checks on startup. You can also choose **Check for updates** in the sidebar. No GitHub account or token is needed. The app verifies the installer against GitHub’s SHA-256 digest and size before you explicitly open Setup. Existing compatible settings and encrypted keys are retained. The private tester channel is optional and separate.
-
-Published releases from Beta 1 onward are locked against tag and asset replacement using GitHub release immutability. Subsequent updates will use new version tags. This is not a Microsoft publisher signature.
+The public channel checks on startup. You can also choose **Check for updates** in the sidebar. No GitHub account or token is needed. The app verifies the installer against GitHub's SHA-256 digest and size before you explicitly open Setup. Existing compatible settings and encrypted keys are retained. The private tester channel is optional and separate. Published releases from Beta 1 onward are locked against tag and asset replacement using GitHub release immutability. Subsequent updates use new version tags. This is not a Microsoft publisher signature.
 
 ## Requirements and beta status
 
-Windows 11 x64; Internet access for dependencies, updates and AI. The installer remains unsigned, has not passed Microsoft Store certification and still needs real Windows installation/update testing. Keep Windows security protections enabled. Automated and simulated UI tests passed, with two Windows-specific tests skipped.
+Windows 11 x64; Internet access for dependencies, updates and AI. Beta 1 to Beta 2 updates were confirmed on a real Windows PC. Beta 3 passed 93 offline tests and UI regression checks; two Windows-specific tests were skipped. Beta 3 still needs Windows installation/update testing. The installer remains unsigned and has not passed Microsoft Store certification. Keep Windows security protections enabled.
 
 ## Proprietary software
 
-The development source repository and private previews remain private. This public repository contains download information and distribution packages only; no open-source license is granted. GitHub’s automatically generated source archives contain the public download repository’s files, not private development code. Compiled application code and runtime assets may be inspectable. Third-party dependencies and applicable legal rights remain unaffected.
+The development source repository and private previews remain private. This public repository contains download information and distribution packages only; no open-source license is granted. GitHub's automatically generated source archives contain the public download repository's files, not private development code. Compiled application code and runtime assets may be inspectable. Third-party dependencies and applicable legal rights remain unaffected.
