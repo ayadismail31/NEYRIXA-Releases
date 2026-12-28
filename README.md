@@ -8,18 +8,19 @@ NEYRIXA brings customizable AI assistance for everyday questions, gaming, studyi
 
 ## Public downloads
 
-**Current public version: 0.8.0 Beta 5** — pre-release.
+**Current public version: 0.8.0 Beta 6** — pre-release.
 
-- [Download NEYRIXA-Setup.exe (Beta 5)](https://github.com/ayadismail31/NEYRIXA-Releases/releases/download/v0.8.0-beta.5/NEYRIXA-Setup.exe)
-- [SHA-256 checksum](https://github.com/ayadismail31/NEYRIXA-Releases/releases/download/v0.8.0-beta.5/SHA256SUMS.txt)
-- [Release notes and all downloads](https://github.com/ayadismail31/NEYRIXA-Releases/releases/tag/v0.8.0-beta.5)
+- [Download NEYRIXA-Setup.exe (Beta 6)](https://github.com/ayadismail31/NEYRIXA-Releases/releases/download/v0.8.0-beta.6/NEYRIXA-Setup.exe)
+- [SHA-256 checksum](https://github.com/ayadismail31/NEYRIXA-Releases/releases/download/v0.8.0-beta.6/SHA256SUMS.txt)
+- [Release notes and all downloads](https://github.com/ayadismail31/NEYRIXA-Releases/releases/tag/v0.8.0-beta.6)
 
 1. Download the installer and verify its SHA-256 checksum.
 2. Close NEYRIXA, open Setup, review the license and choose Install or Update. Setup prepares Python 3.12 and necessary dependencies and builds the branded launcher locally.
-3. Launch NEYRIXA and open **Settings → API Setup Guide**. Choose your provider, follow its official key-creation instructions, paste your own API key and exact supported model ID, and save settings. Optional saved keys are encrypted for your Windows account. Never share credentials.
+3. Launch NEYRIXA and open **Settings → API Setup Guide**. Choose your provider, follow its official key-creation instructions, paste your own API key and exact supported chat model ID, review **Model capabilities**, and save settings. Optional saved keys are encrypted for your Windows account. Never share credentials.
 
 ## Features
 
+- **Model capabilities:** the available features depend on both provider and exact model. NEYRIXA displays separate indicators for image analysis and Smart Live, microphone, game audio and local Windows voice. Documented model hints do not verify account access or quota. Unknown models require explicit confirmation of supported inputs; unsupported or unconfirmed functionality is blocked before capture or AI requests. OpenAI microphone input requires an explicitly selected transcription model, which may incur separate charges. Game audio uses the selected audio-capable chat model. Privacy permissions still apply. No automatic alternate model or paid compatibility checks. Not all provider features are implemented in NEYRIXA.
 - **Interface languages:** English (default), Danish, Swedish, Norwegian, German, French, Spanish, Portuguese, Polish, Turkish, Arabic (RTL), Ukrainian and Simplified Chinese. Open Settings → Interface language → Save language. Core UI labels and warnings across main, mini-chat and image viewer are translated offline. Some technical and status messages, provider-specific API guide details, installer and setup documents remain in English. AI replies follow the conversation language; no AI request or paid translation service is needed to change the interface language.
 - **Assistant, Gaming, Student, Work and Coding:** tailored workspaces with separate chat contexts.
 - **Internet Research:** dedicated sidebar workspace for Wikipedia searches in the 13 supported languages, selectable source excerpts and browser search. It is not unrestricted live web browsing. Enable it in Privacy Center first.
@@ -33,7 +34,7 @@ The public channel checks on startup. You can also choose **Check for updates** 
 
 ## Requirements and beta status
 
-Windows 11 x64; Internet access for dependencies, updates and AI. Beta 1 to Beta 2 updates were confirmed on a real Windows PC. Beta 5 passed 95 offline tests and simulated UI regression checks; two Windows-specific tests were skipped. Beta 5 requires Windows visual/installation/update testing and live Wikipedia connectivity testing. The installer remains unsigned and has not passed Microsoft Store certification. Keep Windows security protections enabled.
+Windows 11 x64; Internet access for dependencies, updates and AI. Beta 1 to Beta 2 updates were confirmed on a real Windows PC. Beta 6 passed 104 offline tests and simulated UI regression checks; two Windows-specific tests were skipped. Beta 6 requires real Windows visual/installation/update testing and live API testing. The installer remains unsigned and has not passed Microsoft Store certification. Keep Windows security protections enabled.
 
 ## Proprietary software
 
