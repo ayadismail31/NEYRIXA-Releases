@@ -8,11 +8,11 @@ NEYRIXA brings customizable AI assistance for everyday questions, gaming, studyi
 
 ## Public downloads
 
-**Current public version: 0.8.0 Beta 7** — pre-release.
+**Current public version: 0.8.0 Beta 9** — pre-release.
 
-- [Download NEYRIXA-Setup.exe (Beta 7)](https://github.com/ayadismail31/NEYRIXA-Releases/releases/download/v0.8.0-beta.7/NEYRIXA-Setup.exe)
-- [SHA-256 checksum](https://github.com/ayadismail31/NEYRIXA-Releases/releases/download/v0.8.0-beta.7/SHA256SUMS.txt)
-- [Release notes and all downloads](https://github.com/ayadismail31/NEYRIXA-Releases/releases/tag/v0.8.0-beta.7)
+- [Download NEYRIXA-Setup.exe (Beta 9)](https://github.com/ayadismail31/NEYRIXA-Releases/releases/download/v0.8.0-beta.9/NEYRIXA-Setup.exe)
+- [SHA-256 checksum](https://github.com/ayadismail31/NEYRIXA-Releases/releases/download/v0.8.0-beta.9/SHA256SUMS.txt)
+- [Release notes and all downloads](https://github.com/ayadismail31/NEYRIXA-Releases/releases/tag/v0.8.0-beta.9)
 
 1. Download the installer and verify its SHA-256 checksum.
 2. Close NEYRIXA, open Setup, review the license in the scrollable terms panel, select the always-visible acceptance checkbox and choose Accept and install or Accept and update. Setup prepares Python 3.12 and necessary dependencies and builds the branded launcher locally.
@@ -20,6 +20,7 @@ NEYRIXA brings customizable AI assistance for everyday questions, gaming, studyi
 
 ## Features
 
+- **Desktop usability:** API Setup Guide opens in a centered modal, with fixed Close and Continue to Settings controls. Only the guide contents scroll. The installed version is reported locally and correctly even offline.
 - **Model capabilities:** the available features depend on both provider and exact model. NEYRIXA displays separate indicators for image analysis and Smart Live, microphone, game audio and local Windows voice. Documented model hints do not verify account access or quota. Unknown models require explicit confirmation of supported inputs; unsupported or unconfirmed functionality is blocked before capture or AI requests. OpenAI microphone input requires an explicitly selected transcription model, which may incur separate charges. Game audio uses the selected audio-capable chat model. Privacy permissions still apply. No automatic alternate model or paid compatibility checks. Not all provider features are implemented in NEYRIXA.
 - **Interface languages:** English (default), Danish, Swedish, Norwegian, German, French, Spanish, Portuguese, Polish, Turkish, Arabic (RTL), Ukrainian and Simplified Chinese. Open Settings → Interface language → Save language. Core UI labels and warnings across main, mini-chat and image viewer are translated offline. Some technical and status messages, provider-specific API guide details, installer and setup documents remain in English. AI replies follow the conversation language; no AI request or paid translation service is needed to change the interface language.
 - **Assistant, Gaming, Student, Work and Coding:** tailored workspaces with separate chat contexts.
@@ -34,7 +35,7 @@ The public channel checks on startup. You can also choose **Check for updates** 
 
 ## Requirements and beta status
 
-Windows 11 x64; Internet access for dependencies, updates and AI. Beta 1 to Beta 2 updates were confirmed on a real Windows PC. Beta 7 passed 106 offline tests and simulated UI regression checks; two Windows-specific tests were skipped. Beta 7 requires real Windows visual/installation/update testing of the revised license layout and live API testing. The installer remains unsigned and has not passed Microsoft Store certification. Keep Windows security protections enabled.
+Windows 11 x64; Internet access for dependencies, updates and AI. Beta 1 to Beta 2 updates were confirmed on a real Windows PC. Beta 9 passed 111 offline tests and simulated UI regression checks; two Windows-specific tests were skipped. Beta 9 requires real Windows visual/installation/update and live API testing. The installer remains unsigned and has not passed Microsoft Store certification. Keep Windows security protections enabled.
 
 ## Proprietary software
 
