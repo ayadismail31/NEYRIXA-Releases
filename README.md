@@ -6,11 +6,12 @@ NEYRIXA brings customizable AI assistance for everyday questions, gaming, studyi
 
 ## Public downloads
 
-**Current public version: 0.8.0 Beta 1** — an experimental release for evaluation.
+**Current public version: 0.8.0 Beta 2** — an experimental release for testing the updater.
 
-- [Download NEYRIXA-Setup.exe](https://github.com/ayadismail31/NEYRIXA-Releases/releases/download/v0.8.0-beta.1/NEYRIXA-Setup.exe)
-- [SHA-256 checksum](https://github.com/ayadismail31/NEYRIXA-Releases/releases/download/v0.8.0-beta.1/SHA256SUMS.txt)
-- [Release notes and all downloads](https://github.com/ayadismail31/NEYRIXA-Releases/releases/tag/v0.8.0-beta.1)
+- [Download NEYRIXA-Setup.exe (Beta 2)](https://github.com/ayadismail31/NEYRIXA-Releases/releases/download/v0.8.0-beta.2/NEYRIXA-Setup.exe)
+- [SHA-256 checksum](https://github.com/ayadismail31/NEYRIXA-Releases/releases/download/v0.8.0-beta.2/SHA256SUMS.txt)
+- [Release notes and all downloads](https://github.com/ayadismail31/NEYRIXA-Releases/releases/tag/v0.8.0-beta.2)
+- [Beta 1 — install this first if you want to test the upgrade](https://github.com/ayadismail31/NEYRIXA-Releases/releases/tag/v0.8.0-beta.1)
 
 1. Download the installer and verify its SHA-256 checksum.
 2. Close NEYRIXA, open Setup and choose Install or Update. Setup prepares Python 3.12 and necessary dependencies and builds the branded launcher locally.
