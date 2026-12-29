@@ -8,12 +8,12 @@ NEYRIXA brings customizable AI assistance for everyday questions, gaming, studyi
 
 ## Public downloads
 
-**Current public version: 1.0.0 RC 1 — Public Beta** — pre-release, not final 1.0.0.
+**Current public version: 1.0.0 RC 2 — Public Beta** — pre-release, not final 1.0.0.
 
-- [Download NEYRIXA-Setup.exe (Public Beta)](https://github.com/ayadismail31/NEYRIXA-Releases/releases/download/v1.0.0-rc.1/NEYRIXA-Setup.exe)
-- [SHA-256 checksum](https://github.com/ayadismail31/NEYRIXA-Releases/releases/download/v1.0.0-rc.1/SHA256SUMS.txt)
-- [End user license agreement (English)](https://github.com/ayadismail31/NEYRIXA-Releases/releases/download/v1.0.0-rc.1/LICENSE-NEYRIXA.txt)
-- [Release notes and all downloads](https://github.com/ayadismail31/NEYRIXA-Releases/releases/tag/v1.0.0-rc.1)
+- [Download NEYRIXA-Setup.exe (Public Beta)](https://github.com/ayadismail31/NEYRIXA-Releases/releases/download/v1.0.0-rc.2/NEYRIXA-Setup.exe)
+- [SHA-256 checksum](https://github.com/ayadismail31/NEYRIXA-Releases/releases/download/v1.0.0-rc.2/SHA256SUMS.txt)
+- [End user license agreement (English)](https://github.com/ayadismail31/NEYRIXA-Releases/releases/download/v1.0.0-rc.2/LICENSE-NEYRIXA.txt)
+- [Release notes and all downloads](https://github.com/ayadismail31/NEYRIXA-Releases/releases/tag/v1.0.0-rc.2)
 
 1. Download the installer and verify its SHA-256 checksum.
 2. Close NEYRIXA, open Setup, review the license in the scrollable terms panel, select the always-visible acceptance checkbox and choose Accept and install or Accept and update. Setup prepares Python 3.12 and necessary dependencies and builds the branded launcher locally.
@@ -24,7 +24,7 @@ NEYRIXA brings customizable AI assistance for everyday questions, gaming, studyi
 - **Desktop personalization:** dark, light and system themes; larger text, accessible reading font, configurable in-app shortcuts, optional Windows autostart and tray, and a first-run guide.
 - **Recovery and privacy:** local preferences backup and restore, settings recovery and crash detection. Optional diagnostics record action categories locally and can be exported manually. No automatic uploads or API keys in preference backups.
 - **API usage:** daily cloud inference attempt counter and configurable limit (100 by default, not a financial cap). Explicit connection tests can consume provider quota; no paid fallback.
-- **Local AI:** optional text-only Ollama using an installed local model. Install and configure Ollama separately in local-only mode and restart it. No cloud fallback.
+- **Approved AI connections:** only approved providers and supported model IDs are available. Ollama and arbitrary Custom API endpoints have been removed. Unsupported old connections require explicit reconfiguration; no automatic provider switching.
 - **Conversation export:** TXT and PDF export, local read-aloud. PDF has font and script limitations; new controls are currently English.
 
 - **Installer usability:** installation, update and removal status, progress and action controls stay visible. The optional details log fills the available space and follows new output without scrolling the whole setup page.
@@ -35,11 +35,11 @@ NEYRIXA brings customizable AI assistance for everyday questions, gaming, studyi
 
 - **Lawful use:** the revised license requires fair play and explicitly prohibits using NEYRIXA to commit or facilitate illegal activity. Installation and updates require affirmative acceptance; uninstallation is unaffected. Users can read the full terms in Settings or download them before installing.
 - **Desktop usability:** API Setup Guide opens in a centered modal, with fixed Close and Continue to Settings controls. Only the guide contents scroll. The installed version is reported locally and correctly even offline.
-- **Model capabilities:** the available features depend on both provider and exact model. NEYRIXA displays separate indicators for image analysis and Smart Live, microphone, game audio and local Windows voice. Documented model hints do not verify account access or quota. Unknown models require explicit confirmation of supported inputs; unsupported or unconfirmed functionality is blocked before capture or AI requests. OpenAI microphone input requires an explicitly selected transcription model, which may incur separate charges. Game audio uses the selected audio-capable chat model. Privacy permissions still apply. No automatic alternate model or paid compatibility checks. Not all provider features are implemented in NEYRIXA.
+- **Model capabilities:** the available features depend on both provider and exact model. NEYRIXA displays separate indicators for image analysis and Smart Live, microphone, game audio and local Windows voice. Documented model hints do not verify account access or quota. Unsupported model IDs and unsupported or unconfirmed functionality are blocked before capture or AI requests. OpenAI microphone input requires an explicitly selected transcription model, which may incur separate charges. Game audio uses the selected audio-capable chat model. Privacy permissions still apply. No automatic alternate model or paid compatibility checks. Not all provider features are implemented in NEYRIXA.
 - **Interface languages:** English (default), Danish, Swedish, Norwegian, German, French, Spanish, Portuguese, Polish, Turkish, Arabic (RTL), Ukrainian and Simplified Chinese. Open Settings → Your profile → Interface language → Save language. Core UI labels and warnings across main, mini-chat and image viewer are translated offline. Some technical and status messages, provider-specific API guide details, installer and setup documents remain in English. AI replies follow the conversation language; no AI request or paid translation service is needed to change the interface language.
 - **Assistant, Gaming, Student, Work and Coding:** tailored workspaces with separate chat contexts.
 - **Internet Research:** dedicated sidebar workspace for Wikipedia searches in the 13 supported languages, selectable source excerpts and browser search. It is not unrestricted live web browsing. Enable it in Privacy Center first.
-- **API Setup Guide:** official instructions for Google Gemini, OpenAI, Anthropic / Claude, OpenRouter, Groq, Mistral, DeepSeek, xAI / Grok, Together AI and trusted OpenAI-compatible custom endpoints. The guide makes no AI calls. Provider access, quotas and possible usage charges depend on your account. No free unlimited API is guaranteed.
+- **API Setup Guide:** official instructions for approved AI providers. The guide makes no AI calls. Provider access, quotas and possible usage charges depend on your account. No free unlimited API is guaranteed.
 - **Responsible AI:** instructions across generative provider requests to refuse real-world illegal or harmful assistance while allowing safe education and fictional gameplay. Model safeguards are not infallible. NEYRIXA does not execute generated actions or automate game input.
 - **Privacy:** local conversation management, optional memory and documents, separately controlled audio and image permissions, encrypted optional keys and no automatic paid provider fallback.
 
@@ -49,7 +49,7 @@ The public channel checks on startup. You can also choose **Check for updates** 
 
 ## Requirements and beta status
 
-Windows 11 x64; Internet access for dependencies, updates and AI. Beta 1 to Beta 2 updates were confirmed on a real Windows PC. RC 1 passed 137 offline Python tests, with 2 skipped; three simulated UI suites passed. Actual Windows visual, installation, update, accessibility, microphone, system tray and live API testing remain pending. The installer remains unsigned and has not passed Microsoft Store certification. Keep Windows security protections enabled.
+Windows 11 x64 (Intel/AMD); Internet access for dependencies, updates and AI. RC 2 passed 137 automated Python tests, with 2 Windows-specific tests skipped, and three simulated UI suites. The updater selection/download and installer payload were verified. The project owner reports trying RC 2 on Windows with their own Google AI Studio API. Full Windows integration, visual layout and other providers' live account tests remain unverified. Setup is unsigned and has not passed Microsoft Store certification. Keep Windows security protections enabled. The identical installer used for private RC 2 testing may retain a private-testing heading in its embedded README.
 
 ## Proprietary software
 
