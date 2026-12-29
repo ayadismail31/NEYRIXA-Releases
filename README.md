@@ -8,18 +8,24 @@ NEYRIXA brings customizable AI assistance for everyday questions, gaming, studyi
 
 ## Public downloads
 
-**Current public version: 0.8.0 Beta 12** — pre-release.
+**Current public version: 1.0.0 RC 1 — Public Beta** — pre-release, not final 1.0.0.
 
-- [Download NEYRIXA-Setup.exe (Beta 12)](https://github.com/ayadismail31/NEYRIXA-Releases/releases/download/v0.8.0-beta.12/NEYRIXA-Setup.exe)
-- [SHA-256 checksum](https://github.com/ayadismail31/NEYRIXA-Releases/releases/download/v0.8.0-beta.12/SHA256SUMS.txt)
-- [End user license agreement (English)](https://github.com/ayadismail31/NEYRIXA-Releases/releases/download/v0.8.0-beta.12/LICENSE-NEYRIXA.txt)
-- [Release notes and all downloads](https://github.com/ayadismail31/NEYRIXA-Releases/releases/tag/v0.8.0-beta.12)
+- [Download NEYRIXA-Setup.exe (Public Beta)](https://github.com/ayadismail31/NEYRIXA-Releases/releases/download/v1.0.0-rc.1/NEYRIXA-Setup.exe)
+- [SHA-256 checksum](https://github.com/ayadismail31/NEYRIXA-Releases/releases/download/v1.0.0-rc.1/SHA256SUMS.txt)
+- [End user license agreement (English)](https://github.com/ayadismail31/NEYRIXA-Releases/releases/download/v1.0.0-rc.1/LICENSE-NEYRIXA.txt)
+- [Release notes and all downloads](https://github.com/ayadismail31/NEYRIXA-Releases/releases/tag/v1.0.0-rc.1)
 
 1. Download the installer and verify its SHA-256 checksum.
 2. Close NEYRIXA, open Setup, review the license in the scrollable terms panel, select the always-visible acceptance checkbox and choose Accept and install or Accept and update. Setup prepares Python 3.12 and necessary dependencies and builds the branded launcher locally.
 3. Launch NEYRIXA and open **Settings → API Setup Guide**. Choose your provider, follow its official key-creation instructions, paste your own API key and exact supported chat model ID, review **Model capabilities**, and save settings. Optional saved keys are encrypted for your Windows account. Never share credentials.
 
 ## Features
+
+- **Desktop personalization:** dark, light and system themes; larger text, accessible reading font, configurable in-app shortcuts, optional Windows autostart and tray, and a first-run guide.
+- **Recovery and privacy:** local preferences backup and restore, settings recovery and crash detection. Optional diagnostics record action categories locally and can be exported manually. No automatic uploads or API keys in preference backups.
+- **API usage:** daily cloud inference attempt counter and configurable limit (100 by default, not a financial cap). Explicit connection tests can consume provider quota; no paid fallback.
+- **Local AI:** optional text-only Ollama using an installed local model. Install and configure Ollama separately in local-only mode and restart it. No cloud fallback.
+- **Conversation export:** TXT and PDF export, local read-aloud. PDF has font and script limitations; new controls are currently English.
 
 - **Installer usability:** installation, update and removal status, progress and action controls stay visible. The optional details log fills the available space and follows new output without scrolling the whole setup page.
 - **Settings and chat usability:** compact settings categories with a persistent Save settings button. Select chat text with the mouse and press Ctrl+C in main chat and interactive mini-chat. Copy works for user and assistant messages, including selected text inside a message. The AI answers directly without a scripted personal introduction or birthday.
@@ -43,7 +49,7 @@ The public channel checks on startup. You can also choose **Check for updates** 
 
 ## Requirements and beta status
 
-Windows 11 x64; Internet access for dependencies, updates and AI. Beta 1 to Beta 2 updates were confirmed on a real Windows PC. Beta 12 passed 127 offline tests and simulated UI regression checks; two Windows-specific tests were skipped. Beta 12 requires real Windows visual/installation/update and live API testing. The installer remains unsigned and has not passed Microsoft Store certification. Keep Windows security protections enabled.
+Windows 11 x64; Internet access for dependencies, updates and AI. Beta 1 to Beta 2 updates were confirmed on a real Windows PC. RC 1 passed 137 offline Python tests, with 2 skipped; three simulated UI suites passed. Actual Windows visual, installation, update, accessibility, microphone, system tray and live API testing remain pending. The installer remains unsigned and has not passed Microsoft Store certification. Keep Windows security protections enabled.
 
 ## Proprietary software
 
