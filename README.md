@@ -8,12 +8,12 @@ NEYRIXA brings customizable AI assistance for everyday questions, gaming, studyi
 
 ## Public downloads
 
-**Current public version: 1.0.0 RC 5 — Public Beta** — pre-release, not final 1.0.0.
+**Current public version: 1.0.0 RC 11 — Public Beta** — pre-release, not final 1.0.0.
 
-- [Download NEYRIXA-Setup.exe (Public Beta)](https://github.com/ayadismail31/NEYRIXA-Releases/releases/download/v1.0.0-rc.5/NEYRIXA-Setup.exe)
-- [SHA-256 checksum](https://github.com/ayadismail31/NEYRIXA-Releases/releases/download/v1.0.0-rc.5/SHA256SUMS.txt)
-- [End user license agreement (English)](https://github.com/ayadismail31/NEYRIXA-Releases/releases/download/v1.0.0-rc.5/LICENSE-NEYRIXA.txt)
-- [Release notes and all downloads](https://github.com/ayadismail31/NEYRIXA-Releases/releases/tag/v1.0.0-rc.5)
+- [Download NEYRIXA-Setup.exe (Public Beta)](https://github.com/ayadismail31/NEYRIXA-Releases/releases/download/v1.0.0-rc.11/NEYRIXA-Setup.exe)
+- [SHA-256 checksum](https://github.com/ayadismail31/NEYRIXA-Releases/releases/download/v1.0.0-rc.11/SHA256SUMS.txt)
+- [End user license agreement (English)](https://github.com/ayadismail31/NEYRIXA-Releases/releases/download/v1.0.0-rc.11/LICENSE-NEYRIXA.txt)
+- [Release notes and all downloads](https://github.com/ayadismail31/NEYRIXA-Releases/releases/tag/v1.0.0-rc.11)
 
 1. Download the installer and verify its SHA-256 checksum.
 2. Close NEYRIXA, open Setup, review the license in the scrollable terms panel, select the always-visible acceptance checkbox and choose Accept and install or Accept and update. Setup prepares Python 3.12 and necessary dependencies and builds the branded launcher locally.
@@ -21,7 +21,9 @@ NEYRIXA brings customizable AI assistance for everyday questions, gaming, studyi
 
 ## Features
 
-- **New in RC 5:** integrated Third-party notices viewer in Settings → About NEYRIXA; no File Explorer window. Optional selected-window Live Mode in all six workspaces, manual world map, broad-area visualization for permitted singleplayer practice only, startup update popup, and read-only API scanner for nine providers. Billing status is shown only when reported by the provider. No exact live map marker or automatic game actions.
+- **New in RC 11:** Luminous dark interface for the main window and mini-chat, with cyan/violet lighting, a luminous AI core in new conversations, focused navigation and subtle activity motion. Light mode and accessibility settings are preserved. Remove individual Crew members with confirmation; your profile and NEYRIXA remain protected. Improved Wikipedia Action API search with a same-language fallback, and local blocking of common adult-website searches in research and AI chat. Browser search requests SafeSearch; these controls are heuristic, not infallible or system-wide.
+
+- **Included since RC 5:** integrated Third-party notices viewer in Settings → About NEYRIXA; no File Explorer window. Optional selected-window Live Mode in all six workspaces, manual world map, broad-area visualization for permitted singleplayer practice only, startup update popup, and read-only API scanner for nine providers. Billing status is shown only when reported by the provider. No exact live map marker or automatic game actions.
 
 - **Desktop personalization:** dark, light and system themes; larger text, accessible reading font, configurable in-app shortcuts, optional Windows autostart and tray, and a first-run guide.
 - **Recovery and privacy:** local preferences backup and restore, settings recovery and crash detection. Optional diagnostics record action categories locally and can be exported manually. No automatic uploads or API keys in preference backups.
@@ -51,7 +53,7 @@ The selected update channel checks on startup and shows a popup for a verified n
 
 ## Requirements and beta status
 
-Windows 11 x64 (Intel/AMD); Internet access for dependencies, updates and AI. RC 5 passed 159 automated Python tests, with 2 Windows-specific tests skipped, and five simulated UI suites. The installer payload and published SHA-256 digest were verified. The project owner reports trying RC 2 on Windows with their own Google AI Studio API; actual RC 5 Windows installation, visual layout, screen capture, live network maps and provider-account validation remain pending. Setup is unsigned and has not passed Microsoft Store certification. Keep Windows security protections enabled.
+Windows 11 x64 (Intel/AMD); Internet access for dependencies, updates and AI. RC 11 passed 179 of 182 offline automated Python tests (3 skipped) and five simulated JavaScript UI suites in private testing. The installer payload and published SHA-256 digest were verified; the public installer is byte-identical to the private RC 11 package. The project owner reports trying RC 2 on Windows with their own Google AI Studio API. The RC 11 visual browser check could not run, and actual Windows installation, visual layout, screen capture, live Wikipedia connectivity, network maps and provider-account validation remain pending. The embedded README may retain older private-testing wording; use the current public release notes. Setup is unsigned and has not passed Microsoft Store certification. Keep Windows security protections enabled.
 
 ## Proprietary software
 
